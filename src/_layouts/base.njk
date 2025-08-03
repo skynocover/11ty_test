@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ title }} - Daino</title>
     <meta name="description" content="{{ description or 'Daino - AI-Powered Collaboration Platform' }}">
-    <link rel="stylesheet" href="/css/tailwind.css">
+    <link rel="stylesheet" href="{{ '/css/tailwind.css' | url }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
     <header class="fixed top-0 left-0 right-0 bg-gray-950/80 backdrop-blur-lg border-b border-gray-800 z-50">
         <nav class="py-4">
             <div class="max-w-7xl mx-auto px-4 flex items-center justify-between">
-                <a href="/" class="flex items-center gap-3 text-white no-underline">
+                <a href="{{ '/' | url }}" class="flex items-center gap-3 text-white no-underline">
                     <div class="logo-icon">
                         <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <rect width="40" height="40" rx="8" fill="url(#gradient)"/>
@@ -31,10 +31,10 @@
                     <span class="text-2xl font-semibold">Daino</span>
                 </a>
                 <ul class="hidden md:flex list-none gap-8 mx-auto">
-                    <li><a href="/features/" class="text-gray-400 hover:text-white transition-colors font-medium">Features</a></li>
-                    <li><a href="/pricing/" class="text-gray-400 hover:text-white transition-colors font-medium">Pricing</a></li>
-                    <li><a href="/about/" class="text-gray-400 hover:text-white transition-colors font-medium">About</a></li>
-                    <li><a href="/blog/" class="text-gray-400 hover:text-white transition-colors font-medium">Blog</a></li>
+                    <li><a href="{{ '/features/' | url }}" class="text-gray-400 hover:text-white transition-colors font-medium">Features</a></li>
+                    <li><a href="{{ '/pricing/' | url }}" class="text-gray-400 hover:text-white transition-colors font-medium">Pricing</a></li>
+                    <li><a href="{{ '/about/' | url }}" class="text-gray-400 hover:text-white transition-colors font-medium">About</a></li>
+                    <li><a href="{{ '/blog/' | url }}" class="text-gray-400 hover:text-white transition-colors font-medium">Blog</a></li>
                 </ul>
                 <div class="flex items-center gap-6">
                     <a href="#" class="hidden md:block text-white font-medium hover:text-gray-400 transition-colors">Sign In</a>
@@ -78,8 +78,8 @@
                 <div>
                     <h4 class="text-base font-semibold mb-4">Product</h4>
                     <ul class="space-y-3">
-                        <li><a href="/features/" class="text-gray-400 hover:text-white transition-colors text-sm">Features</a></li>
-                        <li><a href="/pricing/" class="text-gray-400 hover:text-white transition-colors text-sm">Pricing</a></li>
+                        <li><a href="{{ '/features/' | url }}" class="text-gray-400 hover:text-white transition-colors text-sm">Features</a></li>
+                        <li><a href="{{ '/pricing/' | url }}" class="text-gray-400 hover:text-white transition-colors text-sm">Pricing</a></li>
                         <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">API</a></li>
                         <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Integrations</a></li>
                     </ul>
@@ -87,8 +87,8 @@
                 <div>
                     <h4 class="text-base font-semibold mb-4">Company</h4>
                     <ul class="space-y-3">
-                        <li><a href="/about/" class="text-gray-400 hover:text-white transition-colors text-sm">About</a></li>
-                        <li><a href="/blog/" class="text-gray-400 hover:text-white transition-colors text-sm">Blog</a></li>
+                        <li><a href="{{ '/about/' | url }}" class="text-gray-400 hover:text-white transition-colors text-sm">About</a></li>
+                        <li><a href="{{ '/blog/' | url }}" class="text-gray-400 hover:text-white transition-colors text-sm">Blog</a></li>
                         <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Careers</a></li>
                         <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Contact</a></li>
                     </ul>
@@ -109,6 +109,6 @@
         </div>
     </footer>
 
-    <script src="/js/main.js"></script>
+    <script src="{{ '/js/main.js' | url }}"></script>
 </body>
 </html>
