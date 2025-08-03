@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }} - Daino</title>
+    <meta name="description" content="{{ description or 'Daino - AI-Powered Collaboration Platform' }}">
+    <link rel="stylesheet" href="/css/tailwind.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-950 text-white font-sans antialiased">
+    <header class="fixed top-0 left-0 right-0 bg-gray-950/80 backdrop-blur-lg border-b border-gray-800 z-50">
+        <nav class="py-4">
+            <div class="max-w-7xl mx-auto px-4 flex items-center justify-between">
+                <a href="/" class="flex items-center gap-3 text-white no-underline">
+                    <div class="logo-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="url(#gradient)"/>
+                            <path d="M20 10L25 15L20 20L15 15L20 10Z" fill="white"/>
+                            <path d="M20 20L25 25L20 30L15 25L20 20Z" fill="white" opacity="0.6"/>
+                            <defs>
+                                <linearGradient id="gradient" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#6366F1"/>
+                                    <stop offset="1" stop-color="#8B5CF6"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <span class="text-2xl font-semibold">Daino</span>
+                </a>
+                <ul class="hidden md:flex list-none gap-8 mx-auto">
+                    <li><a href="/features/" class="text-gray-400 hover:text-white transition-colors font-medium">Features</a></li>
+                    <li><a href="/pricing/" class="text-gray-400 hover:text-white transition-colors font-medium">Pricing</a></li>
+                    <li><a href="/about/" class="text-gray-400 hover:text-white transition-colors font-medium">About</a></li>
+                    <li><a href="/blog/" class="text-gray-400 hover:text-white transition-colors font-medium">Blog</a></li>
+                </ul>
+                <div class="flex items-center gap-6">
+                    <a href="#" class="hidden md:block text-white font-medium hover:text-gray-400 transition-colors">Sign In</a>
+                    <a href="#" class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-indigo-500 to-purple-500 text-white rounded-lg font-medium transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-indigo-500/30">Start Free →</a>
+                </div>
+                <button class="md:hidden flex flex-col gap-1 p-2" aria-label="Toggle menu">
+                    <span class="w-6 h-0.5 bg-white transition-all"></span>
+                    <span class="w-6 h-0.5 bg-white transition-all"></span>
+                    <span class="w-6 h-0.5 bg-white transition-all"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="mt-20 min-h-[calc(100vh-80px)]">
+        {{ content | safe }}
+    </main>
+
+    <footer class="bg-gray-900 border-t border-gray-800 pt-16 pb-8 px-4 mt-24">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div class="lg:col-span-1">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="logo-icon">
+                            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="40" height="40" rx="8" fill="url(#gradient-footer)"/>
+                                <path d="M20 10L25 15L20 20L15 15L20 10Z" fill="white"/>
+                                <path d="M20 20L25 25L20 30L15 25L20 20Z" fill="white" opacity="0.6"/>
+                                <defs>
+                                    <linearGradient id="gradient-footer" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#6366F1"/>
+                                        <stop offset="1" stop-color="#8B5CF6"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <span class="text-2xl font-semibold">Daino</span>
+                    </div>
+                    <p class="text-gray-400 text-sm max-w-xs">Reimagine data organization with AI-powered collaboration</p>
+                </div>
+                <div>
+                    <h4 class="text-base font-semibold mb-4">Product</h4>
+                    <ul class="space-y-3">
+                        <li><a href="/features/" class="text-gray-400 hover:text-white transition-colors text-sm">Features</a></li>
+                        <li><a href="/pricing/" class="text-gray-400 hover:text-white transition-colors text-sm">Pricing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">API</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Integrations</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-base font-semibold mb-4">Company</h4>
+                    <ul class="space-y-3">
+                        <li><a href="/about/" class="text-gray-400 hover:text-white transition-colors text-sm">About</a></li>
+                        <li><a href="/blog/" class="text-gray-400 hover:text-white transition-colors text-sm">Blog</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Careers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-base font-semibold mb-4">Resources</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Documentation</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Support</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Privacy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors text-sm">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white/10 text-center">
+                <p class="text-gray-500 text-sm">&copy; 2024 Daino. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

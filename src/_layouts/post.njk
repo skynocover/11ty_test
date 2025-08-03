@@ -1,0 +1,99 @@
+---
+layout: base.njk
+---
+
+<article class="max-w-4xl mx-auto px-4 py-16">
+    <div class="mb-12">
+        <a href="/blog/" class="inline-flex items-center text-gray-400 hover:text-white transition-colors text-sm mb-8">
+            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+            </svg>
+            Back to Blog
+        </a>
+        <h1 class="text-4xl lg:text-5xl font-bold mb-6 leading-tight">{{ title }}</h1>
+        <div class="flex items-center gap-6 text-gray-400">
+            <span>{{ date | dateDisplay }}</span>
+            <span>•</span>
+            <span>{{ author or 'Daino Team' }}</span>
+        </div>
+    </div>
+    
+    <div class="prose prose-invert prose-lg max-w-none">
+        <div class="text-gray-300 leading-relaxed space-y-6">
+            {{ content | safe }}
+        </div>
+    </div>
+    
+    <div class="mt-16 pt-8 border-t border-gray-800">
+        <div>
+            <h3 class="text-xl font-semibold mb-4">Share this post</h3>
+            <div class="flex gap-4">
+                <a href="#" class="px-4 py-2 bg-gray-900 border border-gray-800 rounded-lg text-gray-400 hover:text-white hover:bg-gray-800 hover:border-indigo-500 transition-all">
+                    Twitter
+                </a>
+                <a href="#" class="px-4 py-2 bg-gray-900 border border-gray-800 rounded-lg text-gray-400 hover:text-white hover:bg-gray-800 hover:border-indigo-500 transition-all">
+                    LinkedIn
+                </a>
+                <a href="#" class="px-4 py-2 bg-gray-900 border border-gray-800 rounded-lg text-gray-400 hover:text-white hover:bg-gray-800 hover:border-indigo-500 transition-all">
+                    Copy Link
+                </a>
+            </div>
+        </div>
+    </div>
+</article>
+
+<style>
+/* Prose content styles for blog posts */
+.prose h2 {
+    @apply text-3xl font-semibold mt-12 mb-6 text-white;
+}
+
+.prose h3 {
+    @apply text-2xl font-semibold mt-10 mb-4 text-white;
+}
+
+.prose p {
+    @apply mb-6;
+}
+
+.prose ul,
+.prose ol {
+    @apply mb-6 pl-8;
+}
+
+.prose li {
+    @apply mb-2;
+}
+
+.prose blockquote {
+    @apply border-l-4 border-indigo-500 pl-6 my-8 italic text-gray-400;
+}
+
+.prose code {
+    @apply bg-gray-800 px-2 py-1 rounded text-sm font-mono;
+}
+
+.prose pre {
+    @apply bg-gray-900 border border-gray-800 rounded-lg p-6 overflow-x-auto mb-6;
+}
+
+.prose pre code {
+    @apply bg-transparent p-0;
+}
+
+.prose img {
+    @apply max-w-full h-auto rounded-lg my-8;
+}
+
+.prose a {
+    @apply text-indigo-400 hover:text-indigo-300 transition-colors;
+}
+
+.prose strong {
+    @apply font-semibold text-white;
+}
+
+.prose em {
+    @apply italic;
+}
+</style>
